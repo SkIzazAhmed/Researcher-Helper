@@ -2,6 +2,16 @@
 
 Add the newest entry first. Keep planned work separate from completed work.
 
+## 28 December 2026: 20-citation test set checked
+- Completed: 20 test citations from one computational biology paper, 15 real and 5 deliberately changed. AI drafted the verdicts and an expert reviewer gave the final ones: 7 Supported, 9 Not supported, 4 Unclear.
+- Result: the reviewer agreed with 13 of 20 drafts at first, before reading the verdict guide. We queried four verdicts. After reading the guide, he checked again and changed those four, making 17 of 20. Report both figures with this explanation.
+- Lesson: show reviewers the verdict guide before they start.
+- Also changed: added verdict explanations to FR04, and a rule for claims that are not found (D11).
+- Evidence: the "Citation test set" sheet, kept outside this repository.
+- Still untested: the tool itself. The drafts were visible in the sheet, some were based on abstracts only, and one paper is a small sample.
+- Next action: Izaz replaces the shortened claims with the exact sentences, then runs the first passage search experiment.
+- Related decisions: D02, D05, D11
+
 ## 28 December 2026: planning files committed
 - Completed: committed all ten planning files and pushed them to GitHub. Named the project Researcher Helper.
 - Evidence: commit [3bd6ccc](https://github.com/SkIzazAhmed/Researcher-Helper/commit/3bd6ccc). The files on GitHub match the local ones.

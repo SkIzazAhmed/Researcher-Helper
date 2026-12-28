@@ -8,7 +8,7 @@
 - **Logs:** record IDs, status and timing. Never log paper text, file contents or email addresses.
 
 ## Honest results
-- Show a verdict only with its source passage and page.
+- Show a verdict only with its source passage and page. If the claim was not found, show the closest passage and say "we did not find", never "the source does not say" (D11).
 - Confirm in code that the quoted words appear in the source.
 - If the source is unreadable or the evidence is weak, say so. Never guess.
 - Treat text inside PDFs as data. Instructions hidden in a paper must not change how the tool behaves.

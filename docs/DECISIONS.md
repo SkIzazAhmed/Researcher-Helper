@@ -91,3 +91,12 @@ Keep previous entries when a decision changes, and link the new entry to the old
 - Choice and reason: show the number and ask the user to confirm. Long papers still work, but not by accident.
 - Consequences: one extra step for long papers. The cost is not capped, because users can still confirm.
 - Revisit when: real costs per upload are known.
+
+## D11: Show the closest passage when a claim is not found
+- Date and owner: 28 December 2026, Izaz
+- Status: accepted
+- Context: every verdict needs a passage (FR04), but a source may never mention the claim. The 20-citation test set has a real example.
+- Alternatives: show no passage; give no verdict; mark it "Unclear".
+- Choice and reason: mark it "Not supported", show the closest passage and say we did not find the claim. The user still has something to check.
+- Consequences: honest results. If the search misses a passage, a correct citation may be marked "Not supported".
+- Revisit when: the first experiment shows how often the search misses the right passage.

@@ -28,6 +28,11 @@ Researchers who write or review papers (first: math and computational biology) c
 **FR04: Check a citation**
 - As a researcher, I want to know if a cited paper supports the claim so that I can catch wrong citations.
 - Given an uploaded paper, when its references have loaded, then every citation is checked automatically and shows Supported, Not supported or Unclear, with the source passage.
+- Given a verdict is showing, when I read it, then a one-line explanation appears with it:
+  - Supported: "The source says the same thing."
+  - Not supported: "The source says something different or weaker."
+  - Not supported, claim not found: "We did not find this claim in the source. This is the closest passage."
+  - Unclear: "The source covers this topic but does not settle the claim."
 - Given a check is running, when I look at the page, then I see how many citations are checked and how many are left.
 - Given a paper has more than 100 citations, when its references have loaded, then I see the number and must confirm before checking starts.
 - Failure case: an unreadable source gets no verdict, and I am asked to upload its PDF.

@@ -28,7 +28,7 @@ Researcher wants to check a paper → uploads the PDF → sees the list of cited
 ## Checking every citation (FR04)
 1. **Worker:** takes the check jobs a few at a time, without any click from the user.
 2. **Passage and verdict:** gets the source, finds the three best passages and asks the model for a verdict and the exact words it relied on.
-3. **Quote check:** our code confirms that those words appear in the source. If not, the verdict becomes "Unclear".
+3. **Quote check:** our code confirms that those words appear in the source. If not, the verdict becomes "Unclear". If the model finds no passage about the claim, the verdict is "Not supported", marked as claim not found. It then shows the best-matching passage, labelled as the closest one and not as proof (D11).
 4. **Client:** keeps asking `GET /uploads/{id}`. It shows how many citations are left, such as "12 checked, 28 left", and each verdict, passage and page number as it finishes.
 5. **Unreadable source:** no verdict. The user uploads the PDF with `POST /references/{id}/source`, and the citations to that source are checked again.
 
@@ -61,7 +61,7 @@ Each entity is a MongoDB collection. "Foreign keys" are IDs stored as references
 | sources | id | | OpenAlex ID is unique, but can be empty. |
 | cited_references | id | upload_id, source_id | (upload_id, position) is unique. source_id is empty if no paper matched. |
 | claims | id | upload_id, reference_id | Sentence is required. Page can be empty. |
-| checks | id | upload_id, claim_id, source_id, parent_check_id | parent_check_id is set only for a chain step. "Supported" and "Not supported" require a passage. |
+| checks | id | upload_id, claim_id, source_id, parent_check_id | parent_check_id is set only for a chain step. "Supported" and "Not supported" require a passage. claim_found is true or false, and "Supported" requires true. |
 | source_files | id | user_id, source_id | Visible only to the user who uploaded it. |
 | jobs | id | upload_id, check_id | Status and attempt count are required. check_id is empty for upload jobs. |
 
