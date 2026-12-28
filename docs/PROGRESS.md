@@ -2,6 +2,13 @@
 
 Add the newest entry first. Keep planned work separate from completed work.
 
+## 28 December 2026: planning files committed
+- Completed: committed all ten planning files and pushed them to GitHub. Named the project Researcher Helper.
+- Evidence: commit [3bd6ccc](https://github.com/SkIzazAhmed/Researcher-Helper/commit/3bd6ccc). The files on GitHub match the local ones.
+- Still untested: every technology choice, cost estimate and quality target. No code exists.
+- Next action: Izaz picks one open-access paper and checks 20 of its citations by hand.
+- Related decisions: none
+
 ## 28 December 2026: open decisions settled
 - Completed: accepted React with Vite (D04), keyword search (D05) and separate score figures (D07). Added the count of citations left and the confirmation for papers with more than 100 citations (D10).
 - Evidence: the files in this folder. There is no commit yet.

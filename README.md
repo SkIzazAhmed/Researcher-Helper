@@ -1,10 +1,8 @@
-# Citation Checker
-
-*(working name)*
+# Researcher Helper
 
 Researchers who write or review papers have to check citations by hand. Today they open each cited paper, often across several free sites, and look for the passage behind the claim. This is slow, so wrong citations get through: papers that do not exist, claims that misstate their source, and meanings that change as one paper cites another.
 
-Citation Checker will let a researcher upload a paper and see whether each cited source supports the claim, with the passage as proof. If it cannot read a source, it will say so and ask for the PDF.
+Researcher Helper will let a researcher upload a paper and see whether each cited source supports the claim, with the passage as proof. If it cannot read a source, it will say so and ask for the PDF.
 
 **First users:** researchers in math and computational biology.
 

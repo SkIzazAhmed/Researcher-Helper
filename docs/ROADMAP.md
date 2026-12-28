@@ -9,7 +9,7 @@
 ## Foundation
 - [ ] Agree on users, requirements and release boundaries.
 - [ ] Review data design and technology trade-offs.
-- [ ] Commit all ten Markdown files and verify the commit.
+- [x] Commit all ten Markdown files and verify the commit.
 
 ## First release
 
