@@ -1,6 +1,6 @@
 # Technology choices
 
-React with Vite (D04), keyword search first (D05), and Express and MongoDB (D08) are chosen. Every other choice is **proposed**. Nothing has been built or tested yet. Reasons are recorded in [decisions](DECISIONS.md).
+React with Vite (D04), keyword search plus search by meaning (D12), and Express and MongoDB (D08) are chosen. Every other choice is **proposed**. Only the passage search has been tested. No application code has been built yet. Reasons are recorded in [decisions](DECISIONS.md).
 
 | Layer | Requirement | Options | Choice | Trade-off |
 |---|---|---|---|---|
@@ -9,7 +9,7 @@ React with Vite (D04), keyword search first (D05), and Express and MongoDB (D08)
 | Database | Uploads, references and checks are linked | MongoDB vs PostgreSQL | MongoDB with Mongoose | It does not enforce links between records, so our code must. |
 | Reading PDFs | Link each citation to its sentence and reference | GROBID vs PyMuPDF with our own rules | GROBID | A separate service that needs about 4 GB of memory. |
 | Finding papers | Match a reference to a real paper | OpenAlex vs Crossref | OpenAlex | Needs a key, and its PDF downloads cost money. |
-| Finding the passage | Search inside one source | Keyword search vs vector database | Keyword search first | May miss passages that use different words. |
+| Finding the passage | Search inside one source | Keyword search, search by meaning, or both | Both, top five passages | The server must also run a small language model (bge-small-en-v1.5, about 130 MB). |
 | Verdict | Compare a claim with a passage | Claude Haiku 5.5 vs Claude Sonnet 5.6 | Decide by test | Haiku is cheaper. Its accuracy here is unknown. |
 | Sign-in | Users see only their own work | Google sign-in vs our own passwords | Google sign-in | Users need a Google account. |
 | Slow work | Checks take longer than one request | Jobs collection in MongoDB vs Redis queue | Jobs collection | Slower if usage grows a lot. |
@@ -62,6 +62,8 @@ To keep this low, use a free copy from arXiv or the publisher first, use OpenAle
 |---|---|---|---|
 | Does GROBID link citations correctly? | 100 references against a hand-checked list (NFR02) | Fewer than 90 match | Untested |
 | Does it cope with math papers? | 5 math and 5 computational biology papers | Formulas make claims unreadable | Untested |
-| Is keyword search enough? | 20 hand-checked citations | The right passage is often outside the top 3 | Untested |
+| Is keyword search enough? | 18 usable claims from the 20-citation set | The right passage is in the top 3 for less than 83.5% | **Rejected:** 13 of 18 (72%) |
+| Is keyword search plus meaning enough? | Same 18 claims | Same as above | **Rejected at top 3:** 12 of 18 (67%). Top 5 found 16 of 18. |
+| Does the top 5 hold up on new citations? | 10 new citations from a second paper, script fixed first | The right passage is in the top 5 for less than 83.5% | **Passed:** 10 of 10. Keywords alone found 5. |
 | Which model is good enough? | Same 20 citations on both models | Haiku calls wrong claims "Supported" more often than Sonnet | Untested |
 | Are enough sources free to read? | Count readable sources in 5 real papers | Fewer than half are readable | Untested |

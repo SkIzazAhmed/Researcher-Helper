@@ -2,6 +2,16 @@
 
 Add the newest entry first. Keep planned work separate from completed work.
 
+## 30 December 2026: passage search tested
+- Completed: tested how often the right source passage is found. Izaz set the pass mark at 83.5% before seeing the full results.
+- Test 1, 18 usable claims: keywords alone found 13 in the top 3. Keywords plus meaning found 12. Both failed. In the top 5, keywords plus meaning found 16.
+- Test 2, 10 new citations from a second paper: keywords plus meaning found 10 in the top 5. Keywords alone found 5. The script and the right passages were fixed before this run.
+- Left out of test 1: one claim its source never mentions, and one source we could not get.
+- Evidence: scripts, claims and results in the `citation-test` folder, kept outside this repository because it holds the papers.
+- Still untested: whether the model gives the right verdict. Test 2 is small, has no claims about exact numbers, and AI picked its right passages. No expert has checked the scoring, and claims 4 and 10 are looser matches.
+- Next action: get a Claude API key, then compare Haiku and Sonnet verdicts with the expert's on the 20 citations.
+- Related decisions: D11, D12
+
 ## 28 December 2026: 20-citation test set checked
 - Completed: 20 test citations from one computational biology paper, 15 real and 5 deliberately changed. AI drafted the verdicts and an expert reviewer gave the final ones: 7 Supported, 9 Not supported, 4 Unclear.
 - Result: the reviewer agreed with 13 of 20 drafts at first, before reading the verdict guide. We queried four verdicts. After reading the guide, he checked again and changed those four, making 17 of 20. Report both figures with this explanation.

@@ -11,7 +11,7 @@ Researcher wants to check a paper → uploads the PDF → sees the list of cited
 |---|---|
 | Browser (React) | Upload form, results and progress. Catches simple mistakes early. |
 | API (Express) | Checks identity, ownership, input and limits. |
-| Worker (Node.js) | Runs slow jobs: reading PDFs, finding sources, checking claims. |
+| Worker (Node.js) | Runs slow jobs: reading PDFs, finding sources, searching for passages, checking claims. Also runs the small language model used for search by meaning. |
 | GROBID | Turns a PDF into sentences, citations and references. |
 | MongoDB | Stores users, references, claims, checks and jobs. |
 | Private file storage | Holds uploaded PDFs. |
@@ -27,7 +27,7 @@ Researcher wants to check a paper → uploads the PDF → sees the list of cited
 
 ## Checking every citation (FR04)
 1. **Worker:** takes the check jobs a few at a time, without any click from the user.
-2. **Passage and verdict:** gets the source, finds the three best passages and asks the model for a verdict and the exact words it relied on.
+2. **Passage and verdict:** gets the source, finds the five best passages by combining keyword search with search by meaning (D12), and asks the model for a verdict and the exact words it relied on.
 3. **Quote check:** our code confirms that those words appear in the source. If not, the verdict becomes "Unclear". If the model finds no passage about the claim, the verdict is "Not supported", marked as claim not found. It then shows the best-matching passage, labelled as the closest one and not as proof (D11).
 4. **Client:** keeps asking `GET /uploads/{id}`. It shows how many citations are left, such as "12 checked, 28 left", and each verdict, passage and page number as it finishes.
 5. **Unreadable source:** no verdict. The user uploads the PDF with `POST /references/{id}/source`, and the citations to that source are checked again.

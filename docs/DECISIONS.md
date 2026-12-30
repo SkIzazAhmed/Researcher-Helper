@@ -40,7 +40,7 @@ Keep previous entries when a decision changes, and link the new entry to the old
 
 ## D05: Keyword search before a vector database
 - Date and owner: 28 December 2026, Izaz
-- Status: accepted
+- Status: superseded by D12
 - Context: we search inside one source at a time, not across millions of papers.
 - Alternatives: a vector database, or both together.
 - Choice and reason: keyword search is simpler and can be tested now.
@@ -99,4 +99,13 @@ Keep previous entries when a decision changes, and link the new entry to the old
 - Alternatives: show no passage; give no verdict; mark it "Unclear".
 - Choice and reason: mark it "Not supported", show the closest passage and say we did not find the claim. The user still has something to check.
 - Consequences: honest results. If the search misses a passage, a correct citation may be marked "Not supported".
-- Revisit when: the first experiment shows how often the search misses the right passage.
+- Revisit when: the search misses the right passage on more real papers. In the first tests, the final setup found it for 26 of 28 claims (D12).
+
+## D12: Combine keyword search with search by meaning
+- Date and owner: 30 December 2026, Izaz
+- Status: accepted, supersedes D05
+- Context: keyword search alone found the right passage in the top 3 for 13 of 18 claims (72%). The pass mark was 83.5%.
+- Alternatives: keyword search alone, search by meaning alone, or a vector database.
+- Choice and reason: rank passages by keywords and by meaning, combine the two rankings, and give the model the top five. This found 10 of 10 on new citations. Keywords alone found 5.
+- Consequences: the server must run a small language model and needs more memory. There is no fee per search. No vector database is needed, because we search one source at a time.
+- Revisit when: the right passage is outside the top 5 for more than 16.5% of claims on more papers, or claims about exact numbers are often missed.

@@ -6,7 +6,7 @@
 - **Dates:** Working v1 by 28 January 2027, then testing and fixes until 28 March 2027.
 - **Settled:** every decision in [decisions](docs/DECISIONS.md). The tool is free with a limit, gives no verdict on a source it cannot read, and has a fixed v1 scope.
 - **Proposed:** Anything marked *(p)*, and tools not listed as chosen in the tech stack. Do not treat these as final.
-- **Technologies:** React with Vite, Express, and MongoDB with Mongoose are chosen. GROBID and the other tools are proposed. See [tech stack](docs/TECH_STACK.md).
+- **Technologies:** React with Vite, Express, and MongoDB with Mongoose are chosen. Passages are found by keyword search plus search by meaning (D12). GROBID and the other tools are proposed. See [tech stack](docs/TECH_STACK.md).
 - **Current task:** Review the project documents for gaps and contradictions. Do not implement features or write code.
 - **Out of scope for v1:** Similarity index, book search, Zotero plugin, scanned PDFs, other research fields and automatic paywall access.
 
