@@ -33,4 +33,7 @@ Show verdicts with words as well as colour.
 - Update [progress](PROGRESS.md), and [decisions](DECISIONS.md) if a choice changed.
 
 ## Verification
-No lint, test or build commands exist yet. Until then, check document links, scope and consistency.
+- `npm test` in `server/` runs the automated tests. They use no API key, model or papers.
+- `npm run build` in `client/` checks that the page builds.
+- `npm run evaluate` in `server/` measures passage search and verdicts on the claims in `server/eval/claims.json`.
+- There is no lint command yet. For documents, check links, scope and consistency.

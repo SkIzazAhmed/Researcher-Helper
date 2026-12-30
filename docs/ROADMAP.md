@@ -36,7 +36,8 @@ Sign-in, private results and the monthly limit are also needed, because v1 store
 v1 is complete when this demo works on a real paper and the tests in the requirements have been run.
 
 ### Build order
-1. Test the riskiest part first: do we find the right passage and verdict on 20 hand-checked citations *(p)*? Finding the passage passed on 30 December 2026 (D12). The verdict is not tested yet.
+1. Test the riskiest part first: do we find the right passage and verdict on 20 hand-checked citations *(p)*? Finding the passage passed on 30 December 2026 (D12). The first verdict test failed by one claim, 15 of 19. An improved prompt is waiting to be tested.
+   - Built early: a page that checks one claim against one uploaded source. It is part of FR04 and shows the riskiest part working.
 2. Upload and reference list (FR01, FR02).
 3. Checking (FR04), then the chain (FR05).
 4. Sign-in, limits, failure messages and screen sizes.

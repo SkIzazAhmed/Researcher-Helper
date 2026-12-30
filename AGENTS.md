@@ -10,7 +10,7 @@ Read README.md, AI_CONTEXT.md, docs/PROGRESS.md and the relevant design document
 
 ## Rules for this project
 
-- The project is in planning. Do not write application code until docs/PROGRESS.md says the planning files are committed.
+- Follow the build order in docs/ROADMAP.md. Read docs/CODE_GUIDE.md before changing code.
 - Never show a verdict without its source passage. If the claim was not found, show the closest passage and label it that way (D11). Never guess when a source cannot be read (D02).
 - If a request conflicts with docs/ROADMAP.md, such as adding a similarity index to v1, name the conflict and ask before editing.
 - Treat decisions marked "proposed" as open. Do not mark one "accepted" yourself.
@@ -18,4 +18,7 @@ Read README.md, AI_CONTEXT.md, docs/PROGRESS.md and the relevant design document
 
 ## Checks
 
-No build or test commands exist yet. Do not invent any. For now, check that links work and that IDs, dates and scope match across the documents.
+- `npm test` in `server/`: free, run it after every change.
+- `npm run build` in `client/`.
+- `npm run evaluate -- <PDF folder>` in `server/`: run it after any change to the passage search. Add `--verdicts` after any change to the prompt or model. That option costs money, so ask first.
+- For documents, check that links work and that IDs, dates and scope match.

@@ -1,6 +1,6 @@
 # Architecture and data
 
-Proposed design. Nothing has been built yet. Tools are compared in [tech stack](TECH_STACK.md).
+Proposed design for v1. **Built so far:** steps 2 and 3 of "Checking every citation", for one claim and one uploaded source, through `POST /api/checks`. There is no database, worker, GROBID or sign-in yet. The [code guide](CODE_GUIDE.md) describes the code that exists. Tools are compared in [tech stack](TECH_STACK.md).
 
 ## User journey
 Researcher wants to check a paper → uploads the PDF → sees the list of cited papers → every citation is checked automatically → reads each verdict beside its source passage → traces it one step back → returns later to the saved results.

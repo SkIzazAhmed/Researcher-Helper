@@ -2,6 +2,16 @@
 
 Add the newest entry first. Keep planned work separate from completed work.
 
+## 30 December 2026: first working code
+- Completed: a server and page that check one claim against one uploaded source PDF. AI wrote the first version of the code. Izaz reviews it before committing.
+- Tests: 21 automated tests pass. The page was tried at 375, 768 and 1440 px with a stand-in for the model's answer.
+- Passage search in the new code: 16 of 18 on the first claim set and 14 of 15 on the second, both in the top 5.
+- Verdict test with the first prompt, 19 claims, mark 80%: Haiku matched the expert on 15 (79%) and Sonnet on 13 (68%). Both failed. Neither called any of the 8 wrong claims "Supported", and neither called any of the 7 correct claims "Not supported".
+- Changed because of that: the prompt now has rules for different numbers, similar names and claims that are only partly supported. It has not been measured yet.
+- New verdicts: the expert is away for about a month. An AI model gave the verdicts for the 15 claims from the second paper, before any test model saw them. They show whether two AI models agree, not whether the tool is right.
+- Next action: run `npm run evaluate -- <PDF folder> --verdicts`. Ask the expert to check the 15 verdicts, and claim 12 of the first set, when he is back.
+- Related decisions: D11, D12
+
 ## 30 December 2026: passage search tested
 - Completed: tested how often the right source passage is found. Izaz set the pass mark at 83.5% before seeing the full results.
 - Test 1, 18 usable claims: keywords alone found 13 in the top 3. Keywords plus meaning found 12. Both failed. In the top 5, keywords plus meaning found 16.
