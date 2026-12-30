@@ -1,0 +1,417 @@
+[
+  {
+    "id": "obesity",
+    "paper": "Larsen and Dai (2022), doi:10.3389/fmolb.2022.1059094, CC BY",
+    "judge": "expert",
+    "note": "Used while choosing the search and the prompt, so it cannot show how well they work on new papers.",
+    "claims": [
+      {
+        "no": 1,
+        "sentence": "Adult male C57BL/6J mice raised on LF diets were fed mixed LF and HF-diet pellets in proportions of 0, 1, 10, 25, 50, 75, or 100% HF diet for 7 days.",
+        "sourceName": "Carmody Rachel et al. (2015)",
+        "file": "carmody.pdf",
+        "evidence": [
+          "0, 1, 10, 25, 50, 75, and 100% HFHS"
+        ],
+        "verdict": "Supported"
+      },
+      {
+        "no": 2,
+        "sentence": "Data were collected from 33 mice from the initial microbiome communities and again after 7 days on the new diet for a total of 66 microbiome community observations.",
+        "sourceName": "Carmody Rachel et al. (2015)",
+        "file": "carmody.pdf",
+        "evidence": [
+          "0, 1, 10, 25, 50, 75, and 100% HFHS"
+        ],
+        "verdict": "Unclear"
+      },
+      {
+        "no": 3,
+        "sentence": "A total of 30 Sv129 mice (10 LF diet, 10 HF diet, and 10 HF + inhibitor) and 24 BL6 mice (7 LF diet, 8 HF diet, and 9 HF + inhibitor) were used in this study.",
+        "sourceName": "Xiao et al. (2017)",
+        "file": "xiao.pdf",
+        "evidence": [
+          "30 Sv129 mice: 10 fed",
+          "10 LF-, 10 HF-, and 10 HFI",
+          "30 male 129S6/"
+        ],
+        "verdict": "Supported"
+      },
+      {
+        "no": 4,
+        "sentence": "A key complication in the studies of the microbiome’s effect on obesity is to distinguish the causal interactions of diet on the microbiome from the effects of the microbiome on obesity. In a study published by Xiao et al. (2017), this challenge is addressed by considering two different mouse genotypes.",
+        "sourceName": "Xiao et al. (2017)",
+        "file": "xiao.pdf",
+        "evidence": [
+          "different susceptibility",
+          "divergent effect of HF diets",
+          "exploited the different propensity"
+        ],
+        "verdict": "Supported"
+      },
+      {
+        "no": 5,
+        "sentence": "Not only were human microbiome transplants found to be persistent in their new mouse hosts, but mice that received an “Obese” microbiome gained more weight, even on a low fat, low sugar diet, than mice that received a “Lean” microbiome transplant.",
+        "sourceName": "Ridaura et al. (2013)",
+        "file": "ridaura.pdf",
+        "evidence": [
+          "increased adiposity phenotype of each obese twin",
+          "significantly increased body mass",
+          "Increased total body and fat mass"
+        ],
+        "verdict": "Supported"
+      },
+      {
+        "no": 6,
+        "sentence": "The only bacterial taxon associated with fat intake in the network is Eubacterium, which was previously shown to have an increase relative abundance in the microbiome in high fat, high sugar diets (Turnbaugh et al., 2008).",
+        "sourceName": "Turnbaugh et al. (2008)",
+        "file": "turnbaugh.pdf",
+        "evidence": [
+          "Mollicute lineage in the Firmicutes",
+          "bloom in",
+          "bloom of",
+          "Mollicute bloom"
+        ],
+        "verdict": "Not supported"
+      },
+      {
+        "no": 7,
+        "sentence": "Leukotriene is directly associated with obesity (Back et al., 2014), inflammatory pathways (Busse, 1998), and response to insulin (Martinez-Clemente et al., 2011; Li et al., 2015).",
+        "sourceName": "Back et al. (2014)",
+        "file": "back.pdf",
+        "evidence": [
+          "waist to hip ratio remained an independent predictor",
+          "waist to hip ratio being an independent predictor",
+          "waist to hip ratio) rather than the BMI"
+        ],
+        "verdict": "Not supported"
+      },
+      {
+        "no": 8,
+        "sentence": "The use of a mouse model has many significant advantages (Turnbaugh et al., 2009; Bouskill et al., 2012).",
+        "sourceName": "Bouskill et al. (2012)",
+        "file": "bouskill.pdf",
+        "evidence": [],
+        "verdict": "Not supported"
+      },
+      {
+        "no": 9,
+        "sentence": "Although the microbiome is only one factor of many contributing to obesity (Rabot et al., 2016; Xiao et al., 2017), even a small decrease in the prevalence of obesity in the world’s population will lead to significant reductions in medical costs and prevent tens of thousands of premature deaths.",
+        "sourceName": "Rabot et al. (2016)",
+        "file": "rabot.pdf",
+        "evidence": [
+          "limited role of microbiota",
+          "limited impact"
+        ],
+        "verdict": "Unclear"
+      },
+      {
+        "no": 10,
+        "sentence": "Although the microbiome is only one factor of many contributing to obesity (Rabot et al., 2016; Xiao et al., 2017), even a small decrease in the prevalence of obesity in the world’s population will lead to significant reductions in medical costs and prevent tens of thousands of premature deaths.",
+        "sourceName": "Xiao et al. (2017)",
+        "file": "xiao.pdf",
+        "evidence": [
+          "reflect HF feeding and not",
+          "reflected an effect of HF feeding and not",
+          "rather than obesity"
+        ],
+        "verdict": "Unclear"
+      },
+      {
+        "no": 11,
+        "sentence": "Obesity results in a significantly increased risk in mortality (Global et al., 2016), and is associated with elevated risk for serious health conditions such as hypertension, type two diabetes, heart disease, stroke, osteoarthritis, inflammation, and some cancers (Consortia. Clinical, 1998; Kasen et al., 2007; Bhaskaran et al., 2014; Ryan and Heaner, 2014; Blander et al., 2017).",
+        "sourceName": "Global et al. (2016), the Global BMI Mortality Collaboration",
+        "file": "bmi.pdf",
+        "evidence": [
+          "1·45",
+          "positively related to coronary",
+          "associated with increased all-cause mortality",
+          "not associated with higher mortality",
+          "excess risk for grade 1"
+        ],
+        "verdict": "Supported"
+      },
+      {
+        "no": 12,
+        "sentence": "Cytidine deaminase, the enzyme responsible for deoxycytidine metabolism in the obesity-predictive metabolites, is linked to obesity-associated reduction of immune B-cell responses (Frasca et al., 2008; Frasca et al., 2016).",
+        "sourceName": "Frasca et al. (2016)",
+        "file": "frasca.pdf",
+        "evidence": [
+          "individuals with obesity are negatively associated with AID",
+          "markers of optimal antibody responses",
+          "reduction in activation-induced cytidine deaminase"
+        ],
+        "verdict": "Unclear"
+      },
+      {
+        "no": 13,
+        "sentence": "A previous study (Larsen and Dai, 2015a) has suggested that microbiome community metabolome is more predictive of host dysbiosis than microbiome community structure.",
+        "sourceName": "Larsen and Dai (2015a)",
+        "file": "larsen.pdf",
+        "evidence": [
+          "more predictive of dysbiosis"
+        ],
+        "verdict": "Supported"
+      },
+      {
+        "no": 14,
+        "sentence": "Ruminococcus, which is known to be associated with digestion of complex carbohydrates in the microbiome (Ze et al., 2012), is positively affected by the nutrient parameter “Fiber” in the interaction network.",
+        "sourceName": "Ze et al. (2012)",
+        "file": "ze.pdf",
+        "evidence": [
+          "exceptional ability",
+          "keystone species for the degradation"
+        ],
+        "verdict": "Supported"
+      },
+      {
+        "no": 16,
+        "sentence": "Adult male C57BL/6J mice raised on LF diets were fed mixed LF and HF-diet pellets in proportions of 0, 1, 10, 25, 50, 75, or 100% HF diet for 7 weeks.",
+        "sourceName": "Carmody Rachel et al. (2015)",
+        "file": "carmody.pdf",
+        "evidence": [
+          "0, 1, 10, 25, 50, 75, and 100% HFHS"
+        ],
+        "verdict": "Not supported",
+        "changed": "7 days became 7 weeks"
+      },
+      {
+        "no": 17,
+        "sentence": "A total of 24 Sv129 mice (7 LF diet, 8 HF diet, and 9 HF + inhibitor) and 30 BL6 mice (10 LF diet, 10 HF diet, and 10 HF + inhibitor) were used in this study.",
+        "sourceName": "Xiao et al. (2017)",
+        "file": "xiao.pdf",
+        "evidence": [
+          "30 Sv129 mice: 10 fed",
+          "10 LF-, 10 HF-, and 10 HFI",
+          "30 male 129S6/"
+        ],
+        "verdict": "Not supported",
+        "changed": "swapped the two groups"
+      },
+      {
+        "no": 18,
+        "sentence": "Not only were human microbiome transplants found to be persistent in their new mouse hosts, but mice that received a “Lean” microbiome gained more weight, even on a low fat, low sugar diet, than mice that received an “Obese” microbiome transplant.",
+        "sourceName": "Ridaura et al. (2013)",
+        "file": "ridaura.pdf",
+        "evidence": [
+          "increased adiposity phenotype of each obese twin",
+          "significantly increased body mass",
+          "Increased total body and fat mass"
+        ],
+        "verdict": "Not supported",
+        "changed": "swapped obese and lean"
+      },
+      {
+        "no": 19,
+        "sentence": "Ruminococcus, which is known to be associated with digestion of protein in the microbiome (Ze et al., 2012), is positively affected by the nutrient parameter “Fiber” in the interaction network.",
+        "sourceName": "Ze et al. (2012)",
+        "file": "ze.pdf",
+        "evidence": [
+          "exceptional ability",
+          "keystone species for the degradation"
+        ],
+        "verdict": "Not supported",
+        "changed": "complex carbohydrates became protein"
+      },
+      {
+        "no": 20,
+        "sentence": "Obesity results in a significantly decreased risk in mortality (Global et al., 2016), and is associated with elevated risk for serious health conditions such as hypertension, type two diabetes, heart disease, stroke, osteoarthritis, inflammation, and some cancers (Consortia. Clinical, 1998; Kasen et al., 2007; Bhaskaran et al., 2014; Ryan and Heaner, 2014; Blander et al., 2017).",
+        "sourceName": "Global et al. (2016), the Global BMI Mortality Collaboration",
+        "file": "bmi.pdf",
+        "evidence": [
+          "1·45",
+          "positively related to coronary",
+          "associated with increased all-cause mortality",
+          "not associated with higher mortality",
+          "excess risk for grade 1"
+        ],
+        "verdict": "Not supported",
+        "changed": "increased became decreased"
+      }
+    ]
+  },
+  {
+    "id": "doublets",
+    "paper": "Germain et al. (2021), version 1, doi:10.12688/f1000research.73600.1, CC BY",
+    "judge": "AI",
+    "note": "Verdicts were given by an AI model (Claude Opus 5.6) before the test models saw the claims. No expert has checked them.",
+    "claims": [
+      {
+        "no": 1,
+        "sentence": "The proportion of doublets has been shown to be proportional to the number of cells captured (Bloom 2018; Kang et al. 2018).",
+        "sourceName": "Kang et al. (2018)",
+        "file": "kang.pdf",
+        "evidence": [
+          "increased concentrations of loaded cells",
+          "expected multiplet rates when x cells"
+        ],
+        "verdict": "Supported"
+      },
+      {
+        "no": 2,
+        "sentence": "‘Homotypic’ doublets, which are formed by cells of the same type (i.e. similar transcriptional state), are very difficult to identify on the basis of their transcriptome alone (McGinnis, Murrow, and Gartner 2019).",
+        "sourceName": "McGinnis, Murrow, and Gartner (2019)",
+        "file": "mcginni.pdf",
+        "evidence": [
+          "insensitive to doublets formed from transcriptionally",
+          "less sensitive to “homotypic” doublets",
+          "robustly detect homotypic doublets",
+          "insensitive to many ground-truth doublets"
+        ],
+        "verdict": "Supported"
+      },
+      {
+        "no": 3,
+        "sentence": "‘Heterotypic’ doublets (formed by cells of distinct transcriptional states), instead, can appear as an artifactual novel cell type and disrupt downstream analyses (Germain, Sonrel, and Robinson 2020).",
+        "sourceName": "Germain, Sonrel, and Robinson (2020)",
+        "file": "germain.pdf",
+        "evidence": [
+          "different cell types or states are likely to be misclassified"
+        ],
+        "verdict": "Unclear"
+      },
+      {
+        "no": 4,
+        "sentence": "Experimental methods have been devised for detecting doublets in multiplexed samples, using barcodes (Stoeckius et al. 2018) or genotypes (e.g. single-nucleotide polymorphisms) to identify droplets containing material from more than one sample (Kang et al. 2018). While evidently useful, these identify only a fraction of the doublets, and fail to detect doublets formed by cells from the same sample, including heterotypic doublets.",
+        "sourceName": "Stoeckius et al. (2018)",
+        "file": "stoeckius.pdf",
+        "evidence": [
+          "reducing non-identifiable multiplets",
+          "originating from two cells within the same sample"
+        ],
+        "verdict": "Supported"
+      },
+      {
+        "no": 5,
+        "sentence": "For example, DoubletFinder generates a k-nearest neighbor (kNN) graph on the union of real cells and artificial doublets, and estimates the density of artificial doublets in the neighborhood of each cell (McGinnis, Murrow, and Gartner 2019).",
+        "sourceName": "McGinnis, Murrow, and Gartner (2019)",
+        "file": "mcginni.pdf",
+        "evidence": [
+          "proportion of artificial nearest neighbors"
+        ],
+        "verdict": "Supported"
+      },
+      {
+        "no": 6,
+        "sentence": "In a similar fashion, one of the methods proposed by Bais and Kostka (2020), bcds, generates artificial doublets and trains a classifier to distinguish them from real cells.",
+        "sourceName": "Bais and Kostka (2020)",
+        "file": "bais.pdf",
+        "evidence": [
+          "discriminate artificial doublets from",
+          "train gradient boosted decision trees"
+        ],
+        "verdict": "Supported"
+      },
+      {
+        "no": 7,
+        "sentence": "Finally, another strategy proposed by Bais and Kostka (2020) is a coexpression score, cxds, which flags cells that co-express a number of genes that otherwise tend to be mutually exclusive across cells.",
+        "sourceName": "Bais and Kostka (2020)",
+        "file": "bais.pdf",
+        "evidence": [
+          "binomial model for the co-expression",
+          "co-express across cells less often than expected"
+        ],
+        "verdict": "Supported"
+      },
+      {
+        "no": 8,
+        "sentence": "Interestingly, despite several new publications, the benchmark identified the oldest method, DoubletFinder (McGinnis, Murrow, and Gartner 2019), as the most accurate.",
+        "sourceName": "Xi and Li (2021a)",
+        "file": "xi-a.pdf",
+        "evidence": [
+          "has the best detection accuracy",
+          "highlighted as the best computational",
+          "achieved the highest mean AUPRC"
+        ],
+        "verdict": "Supported"
+      },
+      {
+        "no": 9,
+        "sentence": "scDblFinder was independently tested by Xi and Li in the protocol extension to their initial benchmark and was found to have the best overall performance (Xi and Li 2021b).",
+        "sourceName": "Xi and Li (2021b)",
+        "file": "xi-b.pdf",
+        "evidence": [
+          "achieves the highest mean AUPRC and AUROC"
+        ],
+        "verdict": "Supported"
+      },
+      {
+        "no": 10,
+        "sentence": "Several of the benchmark datasets have true doublets flagged by their mixing of single-nucleotide polymorphisms from multiple individuals (Kang et al. 2018).",
+        "sourceName": "Kang et al. (2018)",
+        "file": "kang.pdf",
+        "evidence": [
+          "detect droplets containing two cells",
+          "identify droplets containing two cells from different individuals",
+          "identify 92% of doublets",
+          "identification of 92% of doublets"
+        ],
+        "verdict": "Supported"
+      },
+      {
+        "no": 11,
+        "sentence": "Interestingly, despite several new publications, the benchmark identified the oldest method, DoubletFinder (McGinnis, Murrow, and Gartner 2019), as the least accurate.",
+        "sourceName": "Xi and Li (2021a)",
+        "file": "xi-a.pdf",
+        "evidence": [
+          "has the best detection accuracy",
+          "highlighted as the best computational",
+          "achieved the highest mean AUPRC"
+        ],
+        "verdict": "Not supported",
+        "changed": "most accurate became least accurate"
+      },
+      {
+        "no": 12,
+        "sentence": "Finally, another strategy proposed by Bais and Kostka (2020) is a coexpression score, cxds, which flags cells that co-express a number of genes that otherwise tend to be expressed together across cells.",
+        "sourceName": "Bais and Kostka (2020)",
+        "file": "bais.pdf",
+        "evidence": [
+          "binomial model for the co-expression",
+          "co-express across cells less often than expected"
+        ],
+        "verdict": "Not supported",
+        "changed": "mutually exclusive became expressed together"
+      },
+      {
+        "no": 13,
+        "sentence": "‘Homotypic’ doublets, which are formed by cells of the same type (i.e. similar transcriptional state), are very easy to identify on the basis of their transcriptome alone (McGinnis, Murrow, and Gartner 2019).",
+        "sourceName": "McGinnis, Murrow, and Gartner (2019)",
+        "file": "mcginni.pdf",
+        "evidence": [
+          "insensitive to doublets formed from transcriptionally",
+          "less sensitive to “homotypic” doublets",
+          "robustly detect homotypic doublets",
+          "insensitive to many ground-truth doublets"
+        ],
+        "verdict": "Not supported",
+        "changed": "difficult became easy"
+      },
+      {
+        "no": 14,
+        "sentence": "Several of the benchmark datasets have true doublets flagged by their mixing of antibody barcodes from multiple individuals (Kang et al. 2018).",
+        "sourceName": "Kang et al. (2018)",
+        "file": "kang.pdf",
+        "evidence": [
+          "detect droplets containing two cells",
+          "identify droplets containing two cells from different individuals",
+          "identify 92% of doublets",
+          "identification of 92% of doublets"
+        ],
+        "verdict": "Not supported",
+        "changed": "genetic markers became antibody barcodes"
+      },
+      {
+        "no": 15,
+        "sentence": "scDblFinder was independently tested by Xi and Li in the protocol extension to their initial benchmark and was found to have the best overall performance, but to be one of the slowest methods (Xi and Li 2021b).",
+        "sourceName": "Xi and Li (2021b)",
+        "file": "xi-b.pdf",
+        "evidence": [
+          "one of the fastest doublet-detection methods"
+        ],
+        "verdict": "Not supported",
+        "changed": "added a false statement about speed"
+      }
+    ]
+  }
+]

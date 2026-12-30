@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.models/
+.env
+.DS_Store
+*.log
+
+# Papers are other people's work, so they stay out of this public repository.
+*.pdf
+server/eval/results/
